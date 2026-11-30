@@ -1,0 +1,102 @@
+{
+  "businessName": "Lucky Tours & Travels Unawatuna",
+  "businessProfileUrl": "https://share.google/VjjrMDfKJWBDMspp6",
+  "lastSyncTime": null,
+  "status": "pending_credentials",
+  "statusMessage": "Google Business Profile OAuth credentials not yet configured. Please set GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in .env and authenticate.",
+  "syncIntervalMinutes": 60,
+  "googlePhotos": [],
+  "placeholders": [
+    {
+      "id": "placeholder-1",
+      "title": "Unawatuna Bay Sunset",
+      "subtitle": "Golden coastal afternoon",
+      "category": "guest-memories",
+      "url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Unawatuna Sunset Beach",
+      "isPlaceholder": true
+    },
+    {
+      "id": "placeholder-2",
+      "title": "Galle Fort Lighthouse",
+      "subtitle": "Historic colonial monument",
+      "category": "cultural-historical",
+      "url": "Img/galle-fort-evening.webp",
+      "fullUrl": "Img/galle-fort-evening.webp",
+      "alt": "Galle Fort Lighthouse and ramparts at sunset",
+      "isPlaceholder": true,
+      "fixedBrokenUrl": true
+    },
+    {
+      "id": "placeholder-3",
+      "title": "Blue Whale Watching",
+      "subtitle": "Mirissa ocean excursion",
+      "category": "special-tours",
+      "url": "https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Mirissa Whales",
+      "isPlaceholder": true
+    },
+    {
+      "id": "placeholder-4",
+      "title": "Wild Elephants in Yala",
+      "subtitle": "4x4 Jeep Safari adventure",
+      "category": "safari-moments",
+      "url": "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Yala Safari Elephant",
+      "isPlaceholder": true
+    },
+    {
+      "id": "placeholder-5",
+      "title": "Demodara Nine Arch Bridge",
+      "subtitle": "Ella Hill Country railway",
+      "category": "adventure-trips",
+      "url": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Nine Arch Bridge Ella",
+      "isPlaceholder": true
+    },
+    {
+      "id": "placeholder-6",
+      "title": "Sigiriya Rock Fortress",
+      "subtitle": "World Heritage 5th-century palace",
+      "category": "cultural-historical",
+      "url": "https://images.unsplash.com/photo-1620619767323-b95a89183081?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1620619767323-b95a89183081?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Sigiriya Lion Rock",
+      "isPlaceholder": true
+    },
+    {
+      "id": "placeholder-7",
+      "title": "Rumassala Jungle Beach",
+      "subtitle": "Secluded tropical cove",
+      "category": "travel-experiences",
+      "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Jungle Beach Cove",
+      "isPlaceholder": true
+    },
+    {
+      "id": "placeholder-8",
+      "title": "Temple of the Sacred Tooth",
+      "subtitle": "Kandy Royal City",
+      "category": "cultural-historical",
+      "url": "https://images.unsplash.com/photo-1546708973-b339540b5162?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1546708973-b339540b5162?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Kandy Temple of Tooth",
+      "isPlaceholder": true
+    },
+    {
+      "id": "placeholder-9",
+      "title": "Lucky Tours Fleet",
+      "subtitle": "Comfortable island touring",
+      "category": "travel-experiences",
+      "url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=700&auto=format&fit=crop",
+      "fullUrl": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Lucky Tours Fleet",
+      "isPlaceholder": true
+    }
+  ]
+}

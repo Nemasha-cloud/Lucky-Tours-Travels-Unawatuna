@@ -1,0 +1,545 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Lanka Wildlife Safaris &amp; Adventure Tours | Lucky Tours</title>
+<meta name="description" content="Book Sri Lanka wildlife safaris and adventure tours with Lucky Tours &amp; Travels Unawatuna, including whale watching, snorkeling, scuba diving and fishing trips.">
+<meta name="keywords" content="Sri Lanka wildlife safaris, Sri Lanka adventure tours, Unawatuna tours, whale watching, snorkeling, scuba diving, fishing trips">
+<link rel="canonical" href="https://hostgenics.com/srilanka-wildlife.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Lucky Tours &amp; Travels Unawatuna">
+<meta property="og:title" content="Sri Lanka Wildlife Safaris &amp; Adventure Tours | Lucky Tours">
+<meta property="og:description" content="Explore wildlife safaris and ocean adventure experiences from Unawatuna with Lucky Tours.">
+<meta property="og:url" content="https://hostgenics.com/srilanka-wildlife.html">
+<meta property="og:image" content="https://hostgenics.com/Img/Yala.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sri Lanka Wildlife Safaris &amp; Adventure Tours | Lucky Tours">
+<meta name="twitter:description" content="Explore wildlife safaris and ocean adventure experiences from Unawatuna with Lucky Tours.">
+<meta name="twitter:image" content="https://hostgenics.com/Img/Yala.jpg">
+<link rel="icon" type="image/png" href="Img/Logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link href="assets/css/main.css" rel="stylesheet">
+
+<style>
+body { background: #f8fafc; }
+.wildlife-hero { position: relative; background: linear-gradient(135deg, rgba(15,23,42,.88), rgba(4,78,59,.78)), url('Img/Yala.jpg'); background-size: cover; background-position: center; padding: 165px 0 95px 0; color: #fff; text-align: center; }
+.wildlife-hero-content { position: relative; z-index: 1; max-width: 850px; margin: auto; padding: 0 1rem; }
+.wildlife-badge { display: inline-flex; gap: .5rem; padding: .55rem 1rem; border: 1px solid rgba(244,196,48,.5); border-radius: 50px; background: rgba(244,196,48,.15); color: var(--saffron-gold); font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.wildlife-hero h1 { margin-bottom: 1rem; color: #fff; font: 800 clamp(2.4rem,5vw,4rem)/1.2 var(--heading-font); text-shadow: 0 4px 15px rgba(0,0,0,.4); }
+.wildlife-hero p { max-width: 800px; margin: 0 auto 1.5rem; color: rgba(255,255,255,.92); font-size: clamp(1rem,2vw,1.25rem); line-height: 1.6; }
+.wildlife-map-section { padding: 80px 0; background: linear-gradient(135deg, rgba(4,120,87,.05) 0%, #fff 100%); }
+.wildlife-map-intro { padding: 0 1rem; }
+.wildlife-map-intro h2 { color: var(--luxury-slate); font: 700 clamp(2rem,4vw,2.8rem)/1.15 var(--heading-font); }
+.wildlife-map-intro h2 span { color: var(--cinnamon-emerald); }
+.wildlife-map-intro p { color: #64748b; font-size: 1.05rem; line-height: 1.75; }
+.wildlife-map-features { color: #475569; font-size: .9rem; }
+.wildlife-map-features i { color: #047857; }
+.wildlife-map-box { width: 100%; height: 520px; position: relative; z-index: 1; overflow: hidden; border: 1px solid rgba(4,120,87,.12); border-radius: 20px; box-shadow: 0 20px 60px rgba(4,78,59,.15); }
+#wildlifeMap { width: 100%; height: 100%; }
+.wildlife-map-note { color: #64748b; font-size: .8rem; margin-top: 12px; }
+.wildlife-map-pin { background: transparent; border: none; }
+.wildlife-map-pin div { width: 38px; height: 38px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #047857; border: 2px solid #fff; box-shadow: 0 4px 12px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; }
+.wildlife-map-pin i { transform: rotate(45deg); color: #fff; font-size: 16px; }
+.wildlife-popup { width: 250px; overflow: hidden; }
+.wildlife-popup img { display: block; width: 100%; height: 140px; object-fit: cover; }
+.wildlife-popup-content { padding: 12px; }
+.wildlife-popup-content h6 { color: #064e3b; font-weight: 700; font-size: 16px; margin: 8px 0; }
+.wildlife-popup-content p { color: #64748b; font-size: 13px; margin-bottom: 12px; }
+.wildlife-popup-btn { display: inline-block; padding: 8px 14px; border: 0; border-radius: 30px; background: #25d366; color: #fff; font-size: 12px; font-weight: 700; }
+.wildlife-popup-btn:hover { background: #128c4a; color: #fff; }
+.wildlife-section { padding: 80px 0; background: linear-gradient(135deg, rgba(4,120,87,.05), #fff); }
+.wildlife-section-heading { max-width: 760px; margin: 0 auto 3rem; text-align: center; }
+.wildlife-section-heading h2 { color: var(--luxury-slate); font: 700 clamp(2rem,4vw,2.8rem)/1.15 var(--heading-font); }
+.wildlife-section-heading p { color: #64748b; font-size: 1.05rem; line-height: 1.75; }
+.wildlife-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; }
+.tour-card { height: 100%; overflow: hidden; background: #fff; border: 1px solid #f1f5f9; border-radius: 20px; box-shadow: 0 .125rem .25rem rgba(0,0,0,.075); transition: all .35s ease; }
+.tour-card:hover { transform: translateY(-8px); border-color: rgba(4,120,87,.3); box-shadow: 0 20px 40px rgba(15,23,42,.1); }
+.tour-card img { display: block; width: 100%; height: 220px; object-fit: cover; transition: transform .6s ease; }
+.tour-card:hover img { transform: scale(1.08); }
+.tour-content { display: flex; flex-direction: column; height: calc(100% - 220px); padding: 1.5rem; }
+.tour-content h3 { margin-bottom: .75rem; color: var(--luxury-slate); font: 700 1.25rem/1.25 var(--heading-font); }
+.tour-content p, .tour-content li { color: #64748b; line-height: 1.6; font-size: .9rem; }
+.tour-content ul { flex-grow: 1; padding-left: 1.2rem; margin-bottom: 1.5rem; }
+.tour-content li { margin-bottom: .4rem; }
+.tour-content li::marker { color: var(--cinnamon-emerald); }
+.whatsapp-btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .55rem 1.2rem; border: 1.5px solid #0f172a; border-radius: 50px; background: #fff; color: #0f172a; font-size: .85rem; font-weight: 600; text-decoration: none; transition: all .25s ease; }
+.whatsapp-btn:hover { background: #0f172a; color: #fff; transform: translateY(-2px); }
+.wildlife-cta { padding: 5rem 1.5rem; background: linear-gradient(135deg, #064e3b, #0f172a); color: #fff; text-align: center; }
+.wildlife-cta h2 { color: #fff; font: 700 clamp(2rem,4vw,3rem) var(--heading-font); }
+.wildlife-cta p { max-width: 650px; margin: 0 auto 1.5rem; color: rgba(255,255,255,.8); }
+.wildlife-footer { padding: 1.25rem; background: #09101d; color: #94a3b8; text-align: center; font-size: .85rem; }
+@media (max-width: 991.98px) { .wildlife-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 991.98px) { .wildlife-map-section { padding: 60px 0; } }
+@media (max-width: 767.98px) { .wildlife-hero { padding: 160px 0 90px; } .wildlife-grid { grid-template-columns: 1fr; } .wildlife-map-box { height: 400px; } .wildlife-map-intro { text-align: center; } .wildlife-map-features { justify-content: center; } }
+
+/* Adventure page enhancements */
+.wildlife-hero { background: linear-gradient(135deg,rgba(7,22,35,.88),rgba(4,78,59,.68)),url('Img/Yala.jpg') center/cover; }
+.adventure-filters { display:flex; flex-wrap:wrap; justify-content:center; gap:.7rem; margin:-.75rem 0 2rem; }
+.filter-btn { border:1px solid #d5e3dd; border-radius:100px; background:#fff; color:#164e3c; font-weight:700; padding:.7rem 1.15rem; cursor:pointer; transition:.2s; }
+.filter-btn:hover,.filter-btn.active { background:#047857; color:#fff; border-color:#047857; }
+.tour-card[hidden] { display:none!important; }
+.activity-label { display:inline-block; align-self:flex-start; margin-bottom:.65rem; padding:.3rem .7rem; border-radius:100px; background:#e8f6f0; color:#047857; font-size:.75rem; font-weight:800; }
+.tour-card { display:flex; flex-direction:column; }
+.tour-content { height:auto; flex:1; }
+.tour-content .whatsapp-btn { margin-top:auto; }
+.wildlife-map-box { isolation:isolate; }
+@media(max-width:575px){.filter-btn{font-size:.85rem;padding:.6rem .85rem}.wildlife-map-box{height:360px}}
+</style>
+</head>
+
+<body class="wildlife-page">
+
+<div id="spinner">
+    <div class="preloader-logo-wrap">
+        <div class="preloader-icon"><img src="Img/Logo.png" alt="Lucky Tours &amp; Travels"></div>
+        <div class="preloader-location">UNAWATUNA, SRI LANKA</div>
+    </div>
+</div>
+
+<header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+            <img src="Img/Logo.png" alt="Lucky Tours" class="navbar-brand-image">
+            <div class="d-flex flex-column text-start">
+                <div class="sitename sparkle-text">LUCKY TOURS</div>
+                <span class="logo-subtext">UNAWATUNA</span>
+            </div>
+        </a>
+        <nav id="navmenu" class="navmenu">
+            <i class="mobile-nav-close d-xl-none bi bi-x" onclick="document.body.classList.remove('mobile-nav-active')"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Tours</a></li>
+                <li><a href="srilanka-wildlife.html" class="active"><i class="fa-solid fa-compass me-1" aria-hidden="true"></i>Adventures</a></li>
+                <li><a href="vehicles.html">Vehicles</a></li>
+                <li class="dropdown"><a href="#"><span>Gallery</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                    <ul>
+                        <li><a href="gallery.html#images">Images</a></li>
+                        <li><a href="gallery.html#videos">Videos</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+        <a class="btn-getstarted" href="contact.html"><i class="bi bi-send-fill"></i> Contact</a>
+    </div>
+</header>
+
+<main class="main">
+<section class="wildlife-hero">
+    <div class="wildlife-hero-content" data-aos="fade-up">
+        <span class="wildlife-badge"><i class="fa-solid fa-paw"></i> Explore Sri Lanka Adventures</span>
+        <h1>Sri Lanka Adventures &amp; Experiences</h1>
+        <p>
+            Discover the best of Sri Lanka, from unforgettable wildlife safaris and whale watching to snorkeling, scuba diving and fishing adventures. Explore nature, the ocean and the island with Lucky Tours Unawatuna.
+        </p>
+    </div>
+</section>
+
+<section class="wildlife-map-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <div class="wildlife-map-intro" data-aos="fade-right">
+                    <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill text-uppercase fw-bold mb-3">
+                        <i class="fa-solid fa-map-location-dot me-2"></i>Explore Adventure Locations
+                    </span>
+                    <h2>Discover Sri Lanka's <span>Adventure Locations</span></h2>
+                    <p class="mt-3">Explore wildlife parks, beautiful coastal destinations and exciting ocean activities on our interactive adventure map.</p>
+                    <p>Select any location on the map to discover the attraction, view photographs and contact Lucky Tours to arrange your next adventure.</p>
+                    <div class="wildlife-map-features d-flex flex-wrap gap-3 mb-4">
+                        <span><i class="fa-solid fa-location-dot me-2"></i>Interactive Locations</span>
+                        <span><i class="fa-solid fa-paw me-2"></i>Land & Ocean Adventures</span>
+                        <span><i class="fa-solid fa-route me-2"></i>Explore Sri Lanka</span>
+                    </div>
+                    <a href="#attractions" class="btn btn-success rounded-pill px-4 py-3 fw-bold">
+                        <i class="fa-solid fa-compass me-2"></i>View All Adventures
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="wildlife-map-box"><div id="wildlifeMap"></div></div>
+                <p class="wildlife-map-note"><i class="fa-solid fa-circle-info me-1"></i>Select a location marker to view adventure details.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="wildlife-section" id="attractions">
+    <div class="container">
+        <div class="wildlife-section-heading" data-aos="fade-up">
+            <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill text-uppercase fw-bold mb-3">Explore Our Experiences</span>
+            <h2>All Adventures &amp; Experiences</h2>
+            <p>From wildlife encounters to ocean adventures, discover memorable experiences with flexible itineraries and convenient booking inquiries.</p>
+        </div>
+        <div class="adventure-filters" role="group" aria-label="Filter adventures">
+<button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Adventures</button>
+<button type="button" class="filter-btn" data-filter="wildlife" aria-pressed="false"><i class="fa-solid fa-paw"></i> Wildlife</button>
+<button type="button" class="filter-btn" data-filter="ocean" aria-pressed="false"><i class="fa-solid fa-water"></i> Ocean Activities</button>
+</div>
+        <div class="wildlife-grid" id="adventureGrid">
+        <!-- 1. Mirissa Whale Watching -->
+        <div class="tour-card" data-category="ocean">
+            <img src="Img/Mirissa.jpg"
+                 alt="Whale watching">
+
+            <div class="tour-content">
+                <h3>Mirissa Whale Watching</h3>
+                <p>
+                    Experience an unforgettable ocean adventure
+                    in Mirissa, one of Sri Lanka's well-known
+                    whale-watching destinations. Discover the
+                    beauty of the Indian Ocean and look out for
+                    blue whales, sperm whales and dolphins.
+                </p>
+                <ul>
+                    <li>Whale-watching boat experience</li>
+                    <li>Opportunity to spot blue whales</li>
+                    <li>Observe dolphins in their natural habitat</li>
+                    <li>Enjoy beautiful ocean views</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Mirissa Whale Watching'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+        <!-- 2. Pinnawala -->
+        <div class="tour-card" data-category="wildlife">
+            <img src="Img/pinnawala1.jpg"
+                 alt="Asian elephants">
+
+            <div class="tour-content">
+                <h3>Pinnawala Elephant Experience</h3>
+                <p>
+                    Discover the famous Pinnawala Elephant
+                    Sanctuary and learn about Asian elephants.
+                    Observe these magnificent animals and
+                    learn about elephant conservation.
+                </p>
+                <ul>
+                    <li>Observe Asian elephants</li>
+                    <li>Learn about elephant conservation</li>
+                    <li>Enjoy riverside elephant viewing</li>
+                    <li>Discover Sri Lankan wildlife culture</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Pinnawala Elephant Experience'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+        <!-- 3. Udawalawe -->
+        <div class="tour-card" data-category="wildlife">
+            <img src="Img/elephant.jpg"
+                 alt="Elephant safari">
+
+            <div class="tour-content">
+                <h3>Udawalawe Elephant Safari</h3>
+                <p>
+                    Explore Udawalawe National Park on an
+                    exciting safari. The park is famous for its
+                    large elephant population and beautiful
+                    natural landscapes.
+                </p>
+                <ul>
+                    <li>Jeep safari through the national park</li>
+                    <li>Look for wild elephants</li>
+                    <li>Discover birds and other wildlife</li>
+                    <li>Enjoy natural landscapes and reservoirs</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Udawalawe Elephant Safari'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+        <!-- 4. Habarana -->
+        <div class="tour-card" data-category="wildlife">
+            <img src="Img/habarana.jpg"
+                 alt="Wild elephants">
+
+            <div class="tour-content">
+                <h3>Habarana Elephant Experience</h3>
+                <p>
+                    Discover the wildlife around Habarana,
+                    surrounded by beautiful forests and
+                    natural landscapes. Enjoy an unforgettable
+                    elephant safari experience in the area.
+                </p>
+                <ul>
+                    <li>Explore nearby wildlife parks</li>
+                    <li>Look for wild elephant herds</li>
+                    <li>Enjoy a scenic jeep safari</li>
+                    <li>Discover Sri Lanka's natural environment</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Habarana Elephant Experience'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+        <!-- 5. Wilpattu -->
+        <div class="tour-card" data-category="wildlife">
+            <img src="Img/wilpattu.jpg"
+                 alt="Leopard safari">
+
+            <div class="tour-content">
+                <h3>Wilpattu Leopard Safari</h3>
+                <p>
+                    Explore Wilpattu National Park, famous
+                    for its natural lakes known as villus.
+                    Discover the park's diverse wildlife and
+                    look for the elusive Sri Lankan leopard.
+                </p>
+                <ul>
+                    <li>Guided jeep safari</li>
+                    <li>Opportunity to spot leopards</li>
+                    <li>Discover deer, elephants and birds</li>
+                    <li>Explore natural lakes and forests</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Wilpattu Leopard Safari'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+        <!-- 6. Yala -->
+        <div class="tour-card" data-category="wildlife">
+            <img src="Img/yalasafari.jpg"
+                 alt="Yala wildlife">
+
+            <div class="tour-content">
+                <h3>Yala National Park Safari</h3>
+                <p>
+                    Experience one of Sri Lanka's most famous
+                    wildlife destinations. Yala is particularly
+                    known for its leopard population, elephants,
+                    crocodiles and many bird species.
+                </p>
+                <ul>
+                    <li>Exciting wildlife jeep safari</li>
+                    <li>Look for Sri Lankan leopards</li>
+                    <li>Observe wild elephants and crocodiles</li>
+                    <li>Discover beautiful natural landscapes</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Yala National Park Safari'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+        <!-- 7. Hambantota Bird Park -->
+        <div class="tour-card" data-category="wildlife">
+            <img src="Img/bird.jpg"
+                 alt="Tropical birds">
+
+            <div class="tour-content">
+                <h3>Hambantota Bird Park</h3>
+                <p>
+                    Discover a fascinating world of colourful
+                    birds at Hambantota's bird park. Enjoy
+                    observing a variety of bird species and
+                    learning about birdlife and conservation.
+                </p>
+                <ul>
+                    <li>Discover different bird species</li>
+                    <li>Enjoy colourful bird displays</li>
+                    <li>Learn about bird conservation</li>
+                    <li>Enjoy a relaxing nature experience</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Hambantota Bird Park'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+        <!-- 8. Minneriya -->
+        <div class="tour-card" data-category="wildlife">
+            <img src="Img/minneriya.jpg"
+                 alt="Elephant gathering">
+
+            <div class="tour-content">
+                <h3>Minneriya Elephant Gathering</h3>
+                <p>
+                    Visit Minneriya National Park and discover
+                    one of Sri Lanka's famous elephant-gathering
+                    destinations. During suitable seasons,
+                    large groups of wild elephants can be
+                    seen around the reservoir.
+                </p>
+                <ul>
+                    <li>Jeep safari in Minneriya National Park</li>
+                    <li>Look for groups of wild elephants</li>
+                    <li>Enjoy reservoir and wildlife views</li>
+                    <li>Discover birds and other wildlife</li>
+                </ul>
+                <a class="whatsapp-btn" href="#" onclick="bookTour('Minneriya Elephant Gathering'); return false;">
+                    WhatsApp Inquiry
+                </a>
+            </div>
+        </div>
+
+
+        <!-- 9. Snorkeling -->
+        <article class="tour-card" data-category="ocean">
+          <img src="Img/Snorkeling Experience.jpg" alt="Snorkeling in clear tropical waters of Sri Lanka" loading="lazy" onerror="this.onerror=null;this.src='Img/Mirissa.jpg';">
+          <div class="tour-content"><span class="activity-label">Ocean Adventure</span><h3>Snorkeling Experience</h3>
+          <p>Explore Sri Lanka's colorful underwater world on a snorkeling excursion near the southern coast. Discover reef scenery and marine life when sea conditions are suitable.</p>
+          <ul><li>Explore shallow-water marine environments</li><li>Great for ocean and nature enthusiasts</li><li>Location selected according to sea conditions</li><li>Ask about guided trips and equipment availability</li></ul>
+          <a class="whatsapp-btn" href="https://wa.me/94779499284?text=Hello%2C%20I%20am%20interested%20in%20Snorkeling%20Experience." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Inquiry</a></div>
+        </article>
+        <!-- 10. Scuba diving -->
+        <article class="tour-card" data-category="ocean">
+          <img src="Img/Scuba Diving Experience.jpg" alt="Scuba diving adventure in Sri Lanka" loading="lazy" onerror="this.onerror=null;this.src='Img/Mirissa.jpg';">
+          <div class="tour-content"><span class="activity-label">Ocean Adventure</span><h3>Scuba Diving Experience</h3>
+          <p>Discover the underwater beauty of Sri Lanka through a scuba diving experience arranged with an appropriately qualified diving operator.</p>
+          <ul><li>Discover reefs and underwater scenery</li><li>Options may depend on experience and certification</li><li>Professional supervision and safety requirements apply</li><li>Availability depends on weather and sea conditions</li></ul>
+          <a class="whatsapp-btn" href="https://wa.me/94779499284?text=Hello%2C%20I%20am%20interested%20in%20Scuba%20Diving%20Experience." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Inquiry</a></div>
+        </article>
+        <!-- 11. Fishing -->
+        <article class="tour-card" data-category="ocean">
+          <img src="Img/fishing.jpg" alt="Fishing boat on the Sri Lankan coast" loading="lazy" onerror="this.onerror=null;this.src='Img/Mirissa.jpg';">
+          <div class="tour-content"><span class="activity-label">Ocean Adventure</span><h3>Fishing Trip Experience</h3>
+          <p>Enjoy a memorable coastal fishing outing and experience Sri Lanka's beautiful seascapes. Ask us about available fishing trips and suitable schedules.</p>
+          <ul><li>Scenic coastal boat experience</li><li>Fishing arrangements subject to local rules</li><li>Trips depend on sea and weather conditions</li><li>Contact us for trip details and availability</li></ul>
+          <a class="whatsapp-btn" href="https://wa.me/94779499284?text=Hello%2C%20I%20am%20interested%20in%20a%20Fishing%20Trip." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Inquiry</a></div>
+        </article>
+    </div>
+    </div>
+</section>
+
+ </main>
+
+<section class="wildlife-cta">
+    <h2>Ready for Your Next Adventure?</h2>
+    <p>
+        Contact us to plan your Sri Lankan wildlife
+        experience. We are happy to help you arrange
+        your next adventure.
+    </p>
+
+    <a class="whatsapp-btn"
+       href="https://wa.me/94779499284?text=Hello%2C%20I%20am%20interested%20in%20Sri%20Lanka%20Adventures."
+       target="_blank">
+       Contact Us on WhatsApp
+    </a>
+</section>
+
+<footer class="wildlife-footer">
+    <p class="mb-0">© 2026 <strong>Lucky Tours &amp; Travels Unawatuna</strong>. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const buttons = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('#adventureGrid .tour-card');
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
+    buttons.forEach(b => { b.classList.toggle('active', b === button); b.setAttribute('aria-pressed', String(b === button)); });
+    cards.forEach(card => { card.hidden = filter !== 'all' && card.dataset.category !== filter; });
+  }));
+});
+</script>
+<script>
+const WHATSAPP_NUMBER = "94779499284";
+
+function bookTour(tourName) {
+    const message =
+        "Hello! I am interested in booking the " +
+        tourName +
+        ". Please provide more information.";
+
+    const url =
+        "https://wa.me/" + WHATSAPP_NUMBER +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+    if (window.AOS) {
+        AOS.init({ duration: 700, once: true, offset: 80 });
+    }
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    if (typeof L === "undefined" || !document.getElementById("wildlifeMap")) {
+        console.error("Leaflet map library could not load.");
+        return;
+    }
+
+    const locations = [
+        ["Mirissa Whale Watching", "Whale Watching", 5.9462, 80.4523, "Img/Mirissa.jpg", "Enjoy an ocean adventure and look out for blue whales, sperm whales and dolphins."],
+        ["Pinnawala Elephant Experience", "Elephant Experience", 7.3006, 80.3894, "Img/pinnawala1.jpg", "Discover Asian elephants and learn about elephant care and conservation."],
+        ["Udawalawe Elephant Safari", "Elephant Safari", 6.4750, 80.8880, "Img/elephant.jpg", "Observe wild elephants in their natural habitat at Udawalawe National Park."],
+        ["Habarana Elephant Experience", "Elephant Safari", 8.0450, 80.7500, "Img/habarana.jpg", "Discover elephant habitats and wildlife around Habarana."],
+        ["Wilpattu Leopard Safari", "Leopard Safari", 8.4740, 80.0320, "Img/wilpattu.jpg", "Explore forests, natural lakes and wildlife in Wilpattu National Park."],
+        ["Yala National Park Safari", "Leopard Safari", 6.5671, 81.5048, "Img/yalasafari.jpg", "Discover Sri Lankan leopards, elephants, crocodiles and bird species."],
+        ["Hambantota Bird Park", "Bird Watching", 6.1305, 81.0550, "Img/bird.jpg", "Discover colourful bird species and enjoy a relaxing nature experience."],
+        ["Minneriya Elephant Gathering", "Elephant Safari", 8.0350, 80.9000, "Img/minneriya.jpg", "Discover Minneriya's famous seasonal elephant gathering."],
+        ["Snorkeling Experience", "Ocean Adventure", 6.0097, 80.2484, "Img/Snorkeling Experience.jpg", "Ask about snorkeling experiences around the Unawatuna coast, subject to sea conditions."],
+        ["Scuba Diving Experience", "Ocean Adventure", 6.0097, 80.2484, "Img/Scuba Diving Experience.jpg", "Enquire about diving excursions with qualified local operators."],
+        ["Fishing Trip Experience", "Ocean Adventure", 6.0097, 80.2484, "Img/fishing.jpg", "Enquire about coastal fishing excursions and availability."]
+    ];
+
+    const map = L.map("wildlifeMap", { center: [7.8731, 80.7718], zoom: 7, scrollWheelZoom: false });
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        maxZoom: 18
+    }).addTo(map);
+
+    const icon = L.divIcon({
+        className: "wildlife-map-pin",
+        html: '<div><i class="fa-solid fa-location-dot"></i></div>',
+        iconSize: [38, 38],
+        iconAnchor: [19, 38],
+        popupAnchor: [0, -38]
+    });
+    const markers = typeof L.markerClusterGroup === "function" ? L.markerClusterGroup({ chunkedLoading: true, maxClusterRadius: 50 }) : L.layerGroup();
+
+    locations.forEach(function (location) {
+        const marker = L.marker([location[2], location[3]], { icon: icon });
+        const safeName = location[0].replace(/'/g, "\\'");
+        marker.bindPopup(
+            '<div class="wildlife-popup">' +
+            '<img src="' + location[4] + '" alt="' + location[0] + '">' +
+            '<div class="wildlife-popup-content"><span class="badge bg-success-subtle text-success">' + location[1] + '</span>' +
+            '<h6>' + location[0] + '</h6><p>' + location[5] + '</p>' +
+            '<button class="wildlife-popup-btn" onclick="bookTour(\'' + safeName + '\')"><i class="fa-brands fa-whatsapp me-1"></i>WhatsApp Inquiry</button></div></div>',
+            { maxWidth: 280, minWidth: 250 }
+        );
+        markers.addLayer(marker);
+    });
+
+    map.addLayer(markers);
+    if (markers.getLayers().length) {
+        map.fitBounds(markers.getBounds(), { padding: [30, 30], maxZoom: 7 });
+    }
+    setTimeout(function () { map.invalidateSize(); }, 500);
+    window.addEventListener("resize", function () { map.invalidateSize(); });
+});
+</script>
+
+</body>
+</html>

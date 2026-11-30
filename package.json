@@ -1,0 +1,21 @@
+{
+  "name": "lucky-tours",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "sync": "node server/sync-cli.js",
+    "sync:status": "node server/sync-cli.js --status",
+    "sync:watch": "node server/sync-cli.js --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

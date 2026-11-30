@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*-service-account.json
+
+# Dependencies
+node_modules/
+.venv/
+
+# Backup files
+_backup_pre_optimization/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Log files
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
